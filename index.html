@@ -23,11 +23,36 @@
             border-radius: 12px;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
         }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
         h1 {
             font-size: 2.5em;
-            margin-top: 0;
-            border-bottom: 2px solid rgba(255, 255, 255, 0.4);
-            padding-bottom: 10px;
+            margin: 0;
+        }
+        .uca-logo-link {
+            display: inline-block;
+            background-color: #ffffff;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .uca-logo-link:hover {
+            transform: scale(1.04);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            opacity: 1;
+        }
+        .uca-logo-link img {
+            height: 55px;
+            width: auto;
+            display: block;
         }
         h2 {
             font-size: 1.5em;
@@ -70,7 +95,12 @@
 </head>
 <body>
     <div class="container">
-        <h1>Mi querido profesor</h1>
+        <div class="header-top">
+            <h1>Mi querido profesor</h1>
+            <a href="https://www.uca.es/" target="_blank" rel="noopener noreferrer" class="uca-logo-link" title="Ir a la web de la Universidad de Cádiz">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Logo_UCA.svg/320px-Logo_UCA.svg.png" alt="Logo Universidad de Cádiz (UCA)">
+            </a>
+        </div>
 
         <div class="meta">
             <p><strong>Repositorio:</strong> Pruebas</p>
@@ -93,7 +123,7 @@
         <h2>🏛️ Información Académica</h2>
         <ul>
             <li><strong>Programa:</strong> Máster en Dirección Turística</li>
-            <li><strong>Institución:</strong> Universidad de Cádiz (UCA)</li>
+            <li><strong>Institución:</strong> <a href="https://www.uca.es/" target="_blank" rel="noopener noreferrer">Universidad de Cádiz (UCA)</a></li>
         </ul>
 
         <footer>
@@ -102,3 +132,4 @@
     </div>
 </body>
 </html>
+          
