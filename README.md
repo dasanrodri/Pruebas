@@ -4,6 +4,7 @@
 **Autor:** Daniel Sánchez  
 **Contacto:** [da.sanrodri@alum.uca.es](mailto:da.sanrodri@alum.uca.es)  
 **Campus** Jerez de la frontera
+
 **Fecha:** 9 de diciembre de 2026  
 
 ## 📖 Resumen del Proyecto
