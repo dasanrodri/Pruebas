@@ -3,6 +3,7 @@
 **Repositorio:** Pruebas  
 **Autor:** Daniel Sánchez  
 **Contacto:** [da.sanrodri@alum.uca.es](mailto:da.sanrodri@alum.uca.es)  
+**Campus** Jerez de la frontera
 **Fecha:** 9 de diciembre de 2026  
 
 ## 📖 Resumen del Proyecto
@@ -24,4 +25,4 @@ El objetivo principal de este proyecto es documentar y aplicar el aprendizaje de
 
 ---
 *Desarrollado por Daniel Sánchez - 2026*
-Campus: Jerez de la frontera
+
